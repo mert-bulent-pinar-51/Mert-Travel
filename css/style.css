@@ -931,7 +931,7 @@ html {
     display: inline-flex;
     align-items: center;
     gap: 12px;
-    color: #123D32;
+    color: #F4EBDD;
     font-weight: bold;
     text-decoration: none;
     border-bottom: 2px solid #C6A15B;
@@ -945,7 +945,11 @@ html {
 }
 
 .destination-card .card-content a:hover {
-    color: #C6A15B;
+    color: #0B2923;
+}
+
+.destination-card .card-content a:hover span {
+    color: #0B2923;
 }
 
 .destination-card:hover .destination-image img {
@@ -1388,6 +1392,8 @@ html {
 }
 
 .contact-info h2 {
+    color: #FFFFFF;
+    text-align: left;
     font-size: 30px;
     line-height: 1.4;
     margin: 22px 0 15px;
@@ -3118,5 +3124,19 @@ body.istanbul-page .site-footer {
 }
 
 .special-destination .card-content a:hover {
-    color: #d6b66a;
+    color: #0B2923;
+}
+
+.form-result {
+    display: none;
+    margin-top: 15px;
+    padding: 14px 18px;
+    background: #F4EBDD;
+    border-left: 3px solid #C6A15B;
+    color: #123D32;
+    font-size: 14px;
+}
+
+.form-result:target {
+    display: block;
 }
